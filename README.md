@@ -142,10 +142,10 @@ The project successfully converts educational data into interactive dashboards t
 By leveraging Power BI's advanced analytical capabilities, the dashboard enables stakeholders to make informed decisions and improve educational outcomes.
 
 ---
-## 🔗 Project Repository
+## 🔗 Project Link
 
 GitHub Repository:
-https://github.com/yourusername/School-Infrastructure-Enrollment-Analytics
+https://github.com/saidurgasampenga-bit/School-Infrastructure-Enrollment-Analytics.git
 
 ## 👨‍💻 Author
 
